@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi Cahyaning Mei Anjani, siswa Rekayasa Perangkat Lunak.">
+  <title>Cahyaning Mei Anjani | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">Cahyaning<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="active">Beranda</a>
+      <a href="#about">Tentang</a>
+      <a href="#education">Pendidikan</a>
+      <a href="#skills">Keahlian</a>
+      <a href="#projects">Proyek</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HALO, SELAMAT DATANG DI PORTFOLIO SAYA</p>
+        <h1>Cahyaning <span>Mei Anjani</span></h1>
+        <h2>Siswa Rekayasa Perangkat Lunak</h2>
+        <p class="hero-text">Saya adalah siswa SMK Krian 1 Sidoarjo yang tertarik dengan dunia teknologi, desain, dan pengembangan website. Saya senang mempelajari hal baru serta mengubah ide menjadi karya digital yang bermanfaat.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Lihat Proyek</a>
+          <a class="btn outline" href="cv-cahyaning.pdf" download>Download CV ↓</a>
+        </div>
+      </div>
+      <div class="hero-photo photo-frame">
+        <img src="images/foto-profil.jpg" alt="Foto profil Cahyaning Mei Anjani">
+        <div class="photo-fallback"><span>Foto Profil</span><small>Simpan foto utama sebagai<br>images/foto-profil.jpg</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">KENALI SAYA</p><h2>Tentang <span>Saya</span></h2></div>
+      <div class="about-card">
+        <p>Halo! Saya Cahyaning Mei Anjani, siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo. Saya sedang belajar tentang pembuatan website, dasar pemrograman, desain, dan cara mengembangkan aplikasi.</p>
+        <p>Saya senang mencoba hal baru, mengembangkan kreativitas, dan belajar bekerja sama. Melalui portfolio ini, saya ingin menampilkan proses belajar, kemampuan, serta beberapa proyek yang pernah saya kerjakan.</p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading"><p class="eyebrow">PERJALANAN BELAJAR</p><h2>Pendidikan</h2></div>
+      <article class="timeline-card">
+        <span class="timeline-dot"></span>
+        <p class="date">PENDIDIKAN SAAT INI</p>
+        <h3>SMK Krian 1 Sidoarjo</h3>
+        <p>Jurusan Rekayasa Perangkat Lunak (RPL)</p>
+        <p class="muted">Mempelajari dasar pemrograman, pembuatan website, pengolahan data, dan pengembangan perangkat lunak.</p>
+      </article>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">HAL YANG SAYA PELAJARI</p><h2>Keahlian <span>Saya</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Basic Coding</h3><p>Memahami dasar coding dan struktur website.</p></article>
+        <article class="skill-card"><div class="skill-icon">✦</div><h3>Creativity</h3><p>Mengembangkan ide menjadi desain dan karya yang menarik.</p></article>
+        <article class="skill-card"><div class="skill-icon">◎</div><h3>Communication</h3><p>Berkomunikasi dan bekerja sama dalam kelompok.</p></article>
+        <article class="skill-card"><div class="skill-icon">▧</div><h3>Graphic Design</h3><p>Mengenal pembuatan desain menggunakan Adobe Illustrator.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">KARYA DAN LATIHAN</p><h2>Proyek <span>Saya</span></h2></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="images/project-website.jpg" alt="Proyek website" loading="lazy">
+          <div class="project-info"><span class="tag">WEB DESIGN</span><h3>Personal Portfolio</h3><p>Website sederhana untuk memperkenalkan diri, kemampuan, dan hasil karya saya.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-logo.jpg" alt="Proyek desain logo" loading="lazy">
+          <div class="project-info"><span class="tag">DESIGN</span><h3>Creative Design</h3><p>Latihan membuat desain logotype menggunakan Adobe Illustrator dari ide dan inisial nama.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-school.jpg" alt="Proyek sekolah" loading="lazy">
+          <div class="project-info"><span class="tag">SCHOOL PROJECT</span><h3>School Project</h3><p>Kumpulan tugas dan proyek sekolah sebagai bagian dari proses belajar saya.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading"><p class="eyebrow">MOMEN DAN HASIL KARYA</p><h2>Galeri <span>Foto</span></h2></div>
+      <div class="gallery-grid">
+        <figure><img src="images/galeri-1.jpg" alt="Foto kegiatan 1" loading="lazy"><figcaption>Kegiatan 1</figcaption></figure>
+        <figure><img src="images/galeri-2.jpg" alt="Foto kegiatan 2" loading="lazy"><figcaption>Kegiatan 2</figcaption></figure>
+        <figure><img src="images/galeri-3.jpg" alt="Foto kegiatan 3" loading="lazy"><figcaption>Kegiatan 3</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">JANGAN RAGU MENYAPA</p><h2>Hubungi <span>Saya</span></h2></div>
+      <p class="contact-copy">Terima kasih sudah mengunjungi portfolio saya. Saya senang bisa berbagi karya dan proses belajar saya.</p>
+      <a class="btn primary" href="mailto:emailkamu@example.com">Kirim Email</a>
+      <p class="small-note">Ganti alamat email pada file index.html dengan email yang ingin kamu tampilkan.</p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Cahyaning Mei Anjani. Dibuat dengan semangat belajar.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
